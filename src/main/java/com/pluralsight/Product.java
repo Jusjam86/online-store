@@ -1,6 +1,6 @@
 package com.pluralsight;
 
-public class Products {
+public class Product {
 
     // variables
     private String sku;
@@ -9,7 +9,7 @@ public class Products {
     private String department;
 
     // constructor
-    public Products(String sku, String productName, double price, String department) {
+    public Product(String sku, String productName, double price, String department) {
         this.sku = sku;
         this.productName = productName;
         this.price = price;
